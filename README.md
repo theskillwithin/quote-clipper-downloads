@@ -2,11 +2,17 @@
 
 Remember the line. Find the scene. Keep the clip.
 
-[Download Quote Clipper 2.4 Beta 1](https://github.com/theskillwithin/quote-clipper-downloads/releases/tag/v2.4.0-beta.1)
+[Download Quote Clipper 2.4 Beta 3](https://github.com/theskillwithin/quote-clipper-downloads/releases/tag/v2.4.0-beta.3)
 
 Quote Clipper searches movies and TV episodes you already have, finds a remembered quote, and opens a precise clip editor. It can search local subtitles, identify an episode from public information, verify the timestamp against your video, and use the item currently playing in Plex.
 
 ![Quote Clipper home screen](media/quote-clipper-home.png)
+
+During a search, Quote Clipper spells out whether it is checking the local
+index, identifying the episode, locating the exact library file, or listening
+near a suggested timestamp.
+
+![Quote Clipper identifying a quote and locating its episode](media/quote-clipper-searching.png)
 
 ## "Time is a flat circle"
 
@@ -24,6 +30,13 @@ The trim editor previews the scene and lets you drag the start and end points be
 - Python, FFmpeg, ffprobe, and local speech recognition are included. You do not need to install them.
 - Your media stays where it is. Quote Clipper reads it to search and create the clip you request.
 - Plex is optional. You can use ordinary local, external-drive, or mounted network folders instead.
+- When a Plex item is not mounted as a local file, Quote Clipper can explicitly
+  download the original from the connected Plex server into its private cache.
+- Public quote identification is built in. Codex is not required. Ollama and
+  Codex can be enabled separately as optional fallbacks, but both stay off by
+  default and show whether their engine is detected first.
 - The first beta is pre-release software. Keep your original media files.
 
-The macOS app is signed with an Apple Developer ID. Apple notarization is still pending, so macOS may ask you to confirm the first launch. Windows may also show a SmartScreen prompt because this beta does not yet have a Windows code-signing certificate.
+The macOS download is signed with an Apple Developer ID and notarized by Apple.
+Windows may still show a SmartScreen prompt because this beta does not yet have
+a Windows code-signing certificate.
