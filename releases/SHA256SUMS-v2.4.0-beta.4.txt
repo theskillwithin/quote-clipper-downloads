@@ -1,0 +1,4 @@
+6fd763ebf80724133fc1e92f6c8c77c0b790f5dd1c115040c66a7b91b30cc3fa  Quote-Clipper-macos-arm64.dmg
+e0c31aa7d132f77af7f76988e07c9932a1b0f73481257a4388e5cbb364a86ee4  Quote-Clipper-macos-x86_64.dmg
+c7342983636fb23274f3e261eb90c1240d51628a824ad2edad93532bfa3fc541  Quote-Clipper-windows-x64.zip
+53168129769b1a0cf40d69377089fe29af6cd3eb3e1b58e3d273783bf591acd1  Quote-Clipper-linux-x86_64.tar.gz

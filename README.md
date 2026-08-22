@@ -2,7 +2,7 @@
 
 Remember the line. Find the scene. Keep the clip.
 
-[Download Quote Clipper 2.4 Beta 3](https://github.com/theskillwithin/quote-clipper-downloads/releases/tag/v2.4.0-beta.3)
+[Download Quote Clipper 2.4 Beta 4](https://github.com/theskillwithin/quote-clipper-downloads/releases/tag/v2.4.0-beta.4)
 
 Quote Clipper searches movies and TV episodes you already have, finds a remembered quote, and opens a precise clip editor. It can search local subtitles, identify an episode from public information, verify the timestamp against your video, and use the item currently playing in Plex.
 
