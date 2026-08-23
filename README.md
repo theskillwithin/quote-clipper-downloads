@@ -2,7 +2,7 @@
 
 Remember the line. Find the scene. Keep the clip.
 
-[Download Quote Clipper 2.4 Beta 5](https://github.com/theskillwithin/quote-clipper-downloads/releases/tag/v2.4.0-beta.5)
+[Download Quote Clipper 2.4 Beta 6](https://github.com/theskillwithin/quote-clipper-downloads/releases/tag/v2.4.0-beta.6)
 
 Quote Clipper searches movies and TV episodes you already have, finds a remembered quote, and opens a precise clip editor. It can search local subtitles, identify an episode from public information, verify the timestamp against your video, and use the item currently playing in Plex.
 
@@ -38,5 +38,5 @@ The trim editor previews the scene and lets you drag the start and end points be
 - The first beta is pre-release software. Keep your original media files.
 
 The macOS download is signed with an Apple Developer ID and notarized by Apple.
-Windows may still show a SmartScreen prompt because this beta does not yet have
-a Windows code-signing certificate.
+The Windows download is signed with Microsoft Artifact Signing. Windows may
+still show a SmartScreen prompt while this new publisher builds reputation.
